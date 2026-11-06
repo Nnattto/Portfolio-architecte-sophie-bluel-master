@@ -88,11 +88,17 @@ nav ul {
 	display: flex;
 	align-items: center;
 	list-style-type: none;
+	cursor: pointer;
 
 }
 nav li {
-	padding: 0 10px;
+	padding: 0 20px;
 	font-size: 1.2em;
+}
+nav img {
+	display: block;
+	width: 20px;
+	height: 20px;
 }
 
 li:hover {
@@ -101,19 +107,26 @@ li:hover {
 #introduction {
 	display: flex;
 	align-items: center;
+	margin-top: 140px;
 }
+
 #introduction figure {
-	flex: 1
+	flex: 0 0 50%;
 }
+
 #introduction img {
 	display: block;
 	margin: auto;
-	width: 80%;
+	width: 100%;
 }
 
 #introduction article {
-	flex: 1
+	flex: 1;
+	padding-left: 70px;
+	line-height: 1.15;
+	margin-bottom: 1em;
 }
+
 #introduction h2 {
 	margin-bottom: 1em;
 }
@@ -121,10 +134,21 @@ li:hover {
 #introduction p {
 	margin-bottom: 0.5em;
 }
+
+#introduction, 
+#portfolio {
+	padding: 0 95px;
+}
+
+#portfolio {
+	margin-top: 140px;
+}
+
 #portfolio h2 {
 	text-align: center;
-	margin-bottom: 1em;
+	margin-bottom: 55px;
 }
+
 .gallery {
 	width: 100%;
 	display: grid;
@@ -139,8 +163,9 @@ li:hover {
 }
 #contact {
 	width: 50%;
-margin: auto;
+	margin: auto;
 }
+
 #contact > * {
 	text-align: center;
 
@@ -186,3 +211,30 @@ footer nav ul {
 	margin: 2em
 }
 
+.categories {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 10px;
+	margin-bottom: 50px;
+}
+
+.filter {
+	min-width: 100px;
+	height: 38px;
+	padding: 0px 10px;
+	border: 1px solid #1D6154;
+	border-radius: 60px;
+	background: transparent;
+	color: #1D6154;
+	font-family: 'Syne', sans-serif;
+	font-size: 16px;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background 0.2s, color 0.2s;
+}
+
+.filter:hover, .filter.active {
+	background: #1D6154;
+	color: white;
+}
