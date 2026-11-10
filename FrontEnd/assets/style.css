@@ -100,6 +100,10 @@ nav img {
 	width: 20px;
 	height: 20px;
 }
+nav a {
+	text-decoration: none;
+	color: inherit;
+}
 
 li:hover {
 	color: #B1663C;
@@ -237,4 +241,55 @@ footer nav ul {
 .category button:hover, .category button.active {
 	background: #1D6154;
 	color: white;
+}
+
+.navLogin {
+	font-weight: 600;
+}
+
+.loginPage {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.logRegion {
+	flex: 1;
+}
+
+#login {
+	width: 379px;
+	margin: auto;
+	margin-top: 90px;
+}
+
+#login > * {
+	text-align: center;
+}
+#login h2{
+	margin-bottom: 20px;
+}
+#login form {
+	text-align: left;
+	margin-top:30px;
+	display: flex;
+	flex-direction: column;
+}
+#login input {
+	height: 50px;
+	font-size: 1.2em;
+	border: none;
+	box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.09);
+}
+#login #connect {
+	height: 36px;
+	font-size: 14px;
+}
+#login label {
+	margin: 2em 0 1em 0;
+}
+#login a {
+	text-decoration: underline;
+	color: inherit;
+	
 }
