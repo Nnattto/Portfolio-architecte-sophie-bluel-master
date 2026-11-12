@@ -1,6 +1,5 @@
 const form = document.querySelector("#login form");
 
-
 form.addEventListener("submit", async function (event) {
     event.preventDefault();
     const response = await fetch("http://localhost:5678/api/users/login", {

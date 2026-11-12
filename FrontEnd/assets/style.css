@@ -148,11 +148,6 @@ li:hover {
 	margin-top: 140px;
 }
 
-#portfolio h2 {
-	text-align: center;
-	margin-bottom: 55px;
-}
-
 .gallery {
 	width: 100%;
 	display: grid;
@@ -292,4 +287,55 @@ footer nav ul {
 	text-decoration: underline;
 	color: inherit;
 	
+}
+
+.editMode {
+	display: flex;
+	background-color: black;
+	color: white;
+	width: 100%;
+	justify-content: center;
+	align-items: center;
+	height: 59px;
+	font-size: 16px;
+	font-weight: 400;
+	gap: 21px;
+	position: fixed;
+	top: 0;
+	left: 0;
+}
+
+.myProjects {
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: center;
+	gap: 30px;
+	margin-bottom: 55px;
+}
+
+.myProjects h2 {
+	grid-column: 2;
+}
+
+.projectsEditor {
+	grid-column: 3;
+	display: flex;
+	justify-self: start;
+	gap: 10px;
+}
+
+.mask {
+	display: none;
+}
+
+.loggedIn header {
+	margin-top: 109px;
+}
+
+.loggedIn #portfolio {
+	scroll-margin-top: 59px;
+}
+
+.loggedIn .myProjects {
+	margin-bottom: 90px;
 }
