@@ -317,15 +317,12 @@ footer nav ul {
 	grid-column: 2;
 }
 
-.projectsEditor {
-	grid-column: 3;
+.projectsEditor button {
 	display: flex;
-	justify-self: start;
+	align-items: center;
 	gap: 10px;
-}
-
-.mask {
-	display: none;
+	color: inherit;
+	text-decoration: none;
 }
 
 .loggedIn header {
@@ -338,4 +335,49 @@ footer nav ul {
 
 .loggedIn .myProjects {
 	margin-bottom: 90px;
+}
+
+.modal {
+	position: fixed;
+	inset: 0;
+	background-color: rgba(0, 0, 0, 0.3);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#editWindow {
+	position: relative;
+	box-sizing: border-box;
+	background-color: white;
+	border-radius: 10px;
+	width: 630px;
+	padding: 52.5px 105px;
+	cursor: default;
+}
+
+#closeButton {
+	top: 24px;
+	right: 24px;
+	font-size: 12px;
+}
+
+#returnButton {
+	top: 21px;
+	left: 21px;
+	font-size: 21px;
+}
+
+#closeButton,
+#returnButton {
+	position: absolute;
+	padding: 0;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+/*Rien après ceci.*/
+.mask {
+	display: none;
 }

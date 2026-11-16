@@ -32,7 +32,7 @@ for (let i = 0; i < categories.length; i++) {
 }
 
 const buttonAll = document.querySelector("#btn-all");
-buttonAll.addEventListener("click", function (){
+buttonAll.addEventListener("click", function () {
     const ancien = document.querySelector(".category .active");
     ancien.classList.remove("active");
 

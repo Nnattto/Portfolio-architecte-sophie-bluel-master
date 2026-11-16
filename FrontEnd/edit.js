@@ -15,6 +15,6 @@ if (connected) {
 }
 
 const buttonLogOut = document.querySelector("#logOut");
-buttonLogOut.addEventListener("click", function (){
+buttonLogOut.addEventListener("click", function () {
     localStorage.removeItem("token");
 })
