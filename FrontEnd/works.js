@@ -1,5 +1,6 @@
-const reponse = await fetch('http://localhost:5678/api/works');
-const works = await reponse.json();
+import { getWorksList } from "./api.js";
+
+const works = await getWorksList();
 
 selectedWorks("Tous");
 
@@ -40,7 +41,8 @@ buttonAll.addEventListener("click", function () {
     selectedWorks("Tous");
 });
 
-function selectedWorks(choosedCategory) {
+export async function selectedWorks(choosedCategory) {
+    const works = await getWorksList();
     const sectionGallery = document.querySelector(".gallery");
 
     sectionGallery.innerHTML = "";

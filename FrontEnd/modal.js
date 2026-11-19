@@ -1,4 +1,5 @@
-import { getWorksList } from "./api.js";
+import { getWorksList, deleteWork } from "./api.js";
+import { selectedWorks } from "./works.js";
 
 const modal = document.querySelector("#modal");
 const addPicturesWindow = document.querySelector("#addPicturesWindow");
@@ -36,11 +37,21 @@ async function drawGallery() {
         imageElement.alt = article.title;
         const buttonElement = document.createElement("button");
         buttonElement.type = "button";
+        buttonElement.classList.add("trash");
         buttonElement.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
         
         gallery.appendChild(worksElement);
         worksElement.appendChild(imageElement);
         worksElement.appendChild(buttonElement);
+
+        buttonElement.addEventListener("click", async function() {
+            const isDeleted = await deleteWork(article.id);
+            
+            if (isDeleted) {
+                drawGallery();
+                selectedWorks("Tous");
+            }
+        })
     }
 }
 

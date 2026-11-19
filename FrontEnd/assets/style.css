@@ -184,10 +184,12 @@ li:hover {
 	font-size: 1.2em;
 	border: none;
 	box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.09);
+	padding-left: 5px;
 }
 #contact label {
 	margin: 2em 0 1em 0;
 }
+
 #contact textarea {
 	border: none;
 	box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.09);
@@ -351,21 +353,22 @@ footer nav ul {
 	box-sizing: border-box;
 	background-color: white;
 	border-radius: 10px;
+	height: 688px;
 	width: 630px;
-	padding: 52.5px 105px;
+	padding: 62px 105px 44px 105px;
 	cursor: default;
 }
 
 #closeButton {
-	top: 24px;
-	right: 24px;
-	font-size: 12px;
+	top: 29px;
+	right: 34px;
+	font-size: 18px;
 }
 
 #returnButton {
-	top: 21px;
-	left: 21px;
-	font-size: 21px;
+	top: 29px;
+	left: 36px;
+	font-size: 16px;
 }
 
 #closeButton,
@@ -377,7 +380,175 @@ footer nav ul {
 	cursor: pointer;
 }
 
-/*Rien après ceci.*/
-.mask {
+#openButton {
+	background: transparent;
+	border: none;
+	font: inherit;
+	cursor: pointer;
+}
+
+#picturesGallery {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#editWindow h3 {
+	font-size: 26px;
+	margin-bottom: 48px;
+}
+
+#modalGallery {
+	display: grid;
+	height: 380px;
+	grid-template-columns: repeat(5, 1fr);
+	column-gap: 9px;
+	row-gap: 29px;
+	border-bottom: 1px solid rgba(179, 179, 179, 1);
+	padding-bottom: 67px;
+	overflow-y: auto;
+	align-content: start;
+}
+
+#modalGallery figure {
+	position: relative;
+}
+
+#modalGallery img {
+	width: 100%;
+	height: 103px;
+	object-fit: cover;
+}
+
+#modalGallery button {
+	position: absolute;
+	background-color: black;
+	width: 17px;
+	height: 17px;
+	color: white;
+	border: none;
+	top: 5px;
+	right: 5px;
+	font-size: 11px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border-radius: 2px;
+	cursor: pointer;
+}
+
+#newPictures {
+	margin-top: 38px;
+	width: 237px;
+	height: 36px;
+	background-color: #1D6154;
+	color: white;
+	border-radius: 60px;
+	border: none;
+	font-family: 'Syne';
+	font-size: 14px;
+	cursor: pointer;
+}
+
+#image {
 	display: none;
+}
+
+.addPicturesForm {
+	display: flex;
+	flex-direction: column;
+}
+
+.addPicturesForm label {
+	font-size: 14px;
+	color: rgb(61 61 61 / 1);
+}
+
+.imageZone {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 420px;
+	height: 169px;
+	background-color: rgb(232, 241, 246);
+	border-radius: 3px;
+	box-sizing: border-box;
+	cursor: pointer;
+}
+
+.imageZone i {
+	margin-top: 23px;
+}
+
+.imageZone img {
+	object-fit: contain;
+}
+
+.fa-image {
+	font-size: 60px;
+	color: rgba(185, 197, 204, 1);
+}
+
+.imageZoneText {
+	font-size: 10px;
+	color: rgba(68, 68, 68, 1);
+	margin-top: 7px;
+}
+
+.pill {
+	margin-top: 12px;
+	display: flex;
+	width: 173px;
+	height: 36px;
+	background-color: rgba(203, 214, 220, 1);
+	border-radius: 50px;
+	color: rgba(48, 102, 133, 1);
+	align-items: center;
+	justify-content: center;
+	font-size: 14px;
+}
+
+#title,
+#category {
+	height: 50px;
+	font-size: 14px;
+	border: none;
+	box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.09);
+	padding-left: 10px;
+	font-family: inherit;
+}
+
+#titleZone {
+	margin-top: 31px;
+	margin-bottom: 12px;
+}
+
+#categoryZone {
+	margin-top: 22px;
+	margin-bottom: 11px;
+}
+
+#addPicturesWindow {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+#validate {
+	background-color: rgb(167 167 167 / 1);
+	border: none;
+	width: 237px;
+	height: 36px;
+	margin: 32px 91.5px 0px 91.5px;
+}
+
+.trait {
+	margin-top: 47px;
+	border-top: 1px solid rgb(179 179 179 / 1);
+	display: flex;
+}
+
+.mask {
+	display: none !important; 
 }

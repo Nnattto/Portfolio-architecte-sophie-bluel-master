@@ -77,7 +77,7 @@
 
 <div class="modal mask" id="modal"> <!--Fond gris-->
 	<div id="editWindow"> <!--Boite blanche-->
-		<button type="button" id="closeButton"><i class="fa-solid fa-x"></i></button>
+		<button type="button" id="closeButton"><i class="fa-solid fa-xmark"></i></button>
 		<div id="picturesGallery"> <!--Galerie photo-->
 			<h3>Galerie photo</h3>
 			<div id="modalGallery"> <!--Vue Galerie-->
@@ -89,20 +89,24 @@
 		<div  class="mask" id="addPicturesWindow"> <!--Ajout photo-->
 			<button type="button" id="returnButton"><i class="fa-solid fa-arrow-left"></i></button>
 			<h3>Ajout photo</h3>
-			<div> <!--zone photo--> <!--fond (232, 241, 246, 1)--> <!--Dynamique JS-->
-				<i class="fa-regular fa-image"></i>
-				<button>+ Ajouter photo</button>
-				<p>jpg, png : 4mo max</p>
-			</div>
-			<form action="#">
-				<label for="title">Titre</label>
+			<form action="#" class="addPicturesForm">
+				<label for="image" class="imageZone">
+					<img alt="imagePreview" id="imgPreview" class="mask">
+					<i class="fa-regular fa-image"></i>
+					<span class="pill">+ Ajouter photo</span>
+					<span class="imageZoneText">jpg, png : 4mo max</span>
+				</label>
+				<input type="file" name="image" id="image">
+				<label for="title" id="titleZone">Titre</label>
 				<input type="text" name="title" id="title">
-				<label for="category">Catégorie</label>
+				<label for="category" id="categoryZone">Catégorie</label>
 				<select name="category" id="category">
 					<!--JS-->
 				</select>
-				<!--Border grise-->
-				<input type="submit" value="Valider" id="validate">
+				<p class="mask" id="errorMsg">une erreur est survenue dans le formulaire</p>
+				<div class="trait">
+					<input type="submit" value="Valider" id="validate">
+				</div>
 			</form>
 		</div>
 	</div>
