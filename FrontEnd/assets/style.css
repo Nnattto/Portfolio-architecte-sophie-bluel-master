@@ -158,7 +158,8 @@ li:hover {
 
 .gallery img {
 	width: 100%;
-
+	height: 407px;
+	object-fit: cover;
 }
 #contact {
 	width: 50%;
@@ -288,7 +289,10 @@ footer nav ul {
 #login a {
 	text-decoration: underline;
 	color: inherit;
-	
+}
+#login #email,
+#login #password {
+	padding-left: 10px;
 }
 
 .editMode {
@@ -535,12 +539,35 @@ footer nav ul {
 	align-items: center;
 }
 
+#addPicturesWindow h3 {
+	margin-bottom: 38px;
+}
+
 #validate {
 	background-color: rgb(167 167 167 / 1);
 	border: none;
 	width: 237px;
 	height: 36px;
-	margin: 32px 91.5px 0px 91.5px;
+	justify-content: center;
+	margin-top: 32px;
+}
+
+#validate.ready {
+	background-color: rgb(29 97 84 / 1);
+}
+
+#errorMsg {
+	position: absolute;
+	left: 0;
+	right: 0;
+	text-align: center;
+	color: red;
+	top: 515px;
+}
+
+#imgPreview {
+	height: 169px;
+	width: 100%;
 }
 
 .trait {
