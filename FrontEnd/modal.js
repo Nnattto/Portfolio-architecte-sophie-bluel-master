@@ -12,7 +12,6 @@ const imagePushed = document.querySelector("#image");
 const logo = document.querySelector(".fa-image");
 const pill = document.querySelector(".pill");
 const text = document.querySelector(".imageZoneText");
-const preview = document.querySelector("#imgPreview");
 const picturesForm = document.querySelector(".addPicturesForm");
 const titleForm = document.querySelector("#title");
 const categoryForm = document.querySelector("#category");
@@ -34,10 +33,13 @@ function closeModal() {
 }
 
 function resetPreview() {
+    const ancienne = document.querySelector("#imgPreview");
+    if (ancienne) {
+        ancienne.remove();
+    }
     logo.classList.toggle("mask", false);
     pill.classList.toggle("mask", false);
     text.classList.toggle("mask", false);
-    preview.classList.toggle("mask", true);
     errorMsg.classList.toggle("mask", true);
     imagePushed.value = "";
 }
@@ -164,15 +166,25 @@ newPictures.addEventListener("click", function () {
 
 imagePushed.addEventListener("change", function () {
     const fichier = imagePushed.files[0];
+    const oldPreview = document.querySelector("#imgPreview");
+    const imageZone = document.querySelector(".imageZone");
     if (!fichier) {
         resetPreview();
+        updateValidateButton();
         return;
     }
-    preview.src = URL.createObjectURL(fichier);
+    const previewElement = document.createElement("img");
+    if (oldPreview) {
+        oldPreview.remove();
+    }
+    previewElement.src = URL.createObjectURL(fichier);
+    previewElement.alt = "aperçu de l'image";
+    previewElement.id = "imgPreview";
+
+    imageZone.appendChild(previewElement);
     logo.classList.toggle("mask", true);
     pill.classList.toggle("mask", true);
     text.classList.toggle("mask", true);
-    preview.classList.toggle("mask", false);
     updateValidateButton();
 });
 
